@@ -1,0 +1,18 @@
+{
+  "name": "shopify",
+  "version": "1.0.0",
+  "title": "مكتبة shopify للغة APL",
+  "description": "شوبيفاي. كلمات عربية للغة APL تلف حزمة shopify.",
+  "entry": "shopify_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "ShopifyAPI"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "shopify"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-shopify"
+}
