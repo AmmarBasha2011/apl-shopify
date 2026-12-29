@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة shopify للغة APL
 
 شوبيفاي. كلمات عربية للغة APL تلف حزمة Python الحقيقية `shopify`.
